@@ -1,0 +1,10 @@
+[Unit]
+Description=Run ram monitor every hour
+
+[Timer]
+Unit=ram_monitor.service
+OnBootSec=1min
+OnUnitActiveSec=1h
+
+[Install]
+WantedBy=timers.target

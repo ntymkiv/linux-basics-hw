@@ -1,0 +1,10 @@
+[Unit]
+Description=Run disk monitor every hour
+
+[Timer]
+Unit=disk_monitor.service
+OnBootSec=1min
+OnUnitActiveSec=1h
+
+[Install]
+WantedBy=timers.target
