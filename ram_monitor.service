@@ -1,0 +1,11 @@
+[Until]
+Description=RAM Usage Monitor Service
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/ram_monitor.sh
+User=root
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=log watcher and notification service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/log_watcher.sh
+
+[Install]
+WantedBy=multi-user.target
