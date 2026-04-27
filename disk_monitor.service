@@ -1,4 +1,4 @@
-[Until]
+[Unit]
 Description=Disk Usage Monitor Service
 After=network.target
 
