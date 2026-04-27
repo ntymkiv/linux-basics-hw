@@ -1,4 +1,4 @@
-[Until]
+[Unit]
 Description=RAM Usage Monitor Service
 After=network.target
 
